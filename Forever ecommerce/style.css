@@ -1,0 +1,234 @@
+*{
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.navbar{
+    padding: 20px; 
+    display: flex;
+    justify-content: space-around;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar img{
+    width: 170px; 
+}
+
+.navbar a{
+    text-decoration: none;
+    margin-top: 10px; 
+    transition: 0.5s;
+    color: black;
+}
+
+.navbar a:hover{
+    color:aqua;
+}
+
+.navLinks{
+    display: flex; 
+    justify-content: center;
+    flex: 1; 
+    gap: 45px; 
+}
+
+.icons{
+    display: flex;
+    gap: 25px; 
+    margin-left: 100px; 
+}
+
+.icons img{
+    width: 20px; 
+    margin-left: 20px; 
+}
+
+.hero img{
+   width: 330px;
+   height: 410px;
+   border-radius: 20px; 
+}
+
+.hero{ 
+    display: flex;
+    align-items: center;      /* vertically center items */
+    justify-content: space-between;
+    padding: 50px 100px;
+    margin-top: 50px;
+} 
+
+.ad{
+    flex: 1;
+    text-align: left;
+}
+
+.ad h1{
+    margin-bottom: 20px;
+    margin-left: 300px; 
+}
+
+.ad p{
+    margin-left: 300px; 
+}
+
+.ad button{
+    padding: 12px 25px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-left: 300px; 
+    border-radius: 3px; 
+}
+
+.ad button:hover{
+    background-color: aqua;
+    color: black;
+}
+
+/* Section text */
+.hero1 h1{
+    margin-top: 30px;
+}
+
+.hero1 p{
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Image container */
+.hero1Images{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;  /* keeps images centered */
+    gap: 29px;                /* controls spacing between images */
+    flex-wrap: wrap;          /* responsive for small screens */
+}
+
+/* Each product card */
+.image{
+    text-align: center;
+}
+
+/* Product images */
+.image img{
+    width: 200px;
+    transition: 0.5s;
+    cursor: pointer; 
+}
+
+.image img:hover{
+    transform: scale(1.05);
+}
+
+/* Product text */
+.image p{
+    font-size: 12px;
+    margin-top: 10px;
+    text-align: left;
+    font-size: 10px;
+}
+
+/* BestSeller Section */
+
+.BestSeller h1{
+    text-align: Center;
+}
+
+.BestSeller p{
+    text-align: center;
+}
+
+.BestSellerImages{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;  /* keeps images centered */
+    gap: 29px;                /* controls spacing between images */
+    flex-wrap: wrap;  
+}
+
+.images1 img{
+    width: 200px;
+    transition: 0.5s;
+    cursor: pointer; 
+}
+
+.images1 p{
+    font-size: 12px;
+    margin-top: 10px;
+    text-align: left;
+    font-size: 10px;
+}
+
+.images1 img:hover{
+    transform: scale(1.05);
+}
+
+.discountcard{
+    margin-top: 160px; 
+}
+
+.discountcard h1{
+    text-align: center; 
+}
+
+.discountcard input{
+    margin-left: 350px; 
+    padding: 10px; 
+    padding-right: 280px; 
+}
+
+.discountcard button{
+    padding: 11.5px; 
+    cursor: pointer; 
+    background-color: black;
+    color: white; 
+    border: none; 
+    transition: 0.5s; 
+}
+
+.discountcard button:hover{
+    background-color: aqua; 
+    color: black; 
+}
+
+.footer{
+    margin-top: 200px;  
+    padding: 10px; 
+    margin-right: 800px; 
+}
+
+.footer img{
+    width: 150px; 
+}
+
+.footer p{
+    text-align: left; 
+}
+
+.footerContainer{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px;
+}
+
+.footer{
+    width: 60%;
+    margin-left: 430px; 
+}
+
+.footer1{
+    width: 30%;
+}
+
+.disclaimer{
+    padding: 20px; 
+}
+
+.disclaimer p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}

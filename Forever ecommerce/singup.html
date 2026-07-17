@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="singup.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Login</title>
+</head>
+<body>
+     <!-------Header Section-------->
+    <div class="header">
+        <div class="navbar">
+            <img src="images/download (4).png">
+        <div class="navLinks">
+            <a href="index.html">Home</a>
+            <a href="#">Latest Arrivals</a>
+            <a href="login.html">Login</a>
+            <a href="#">SignUp</a>
+
+            <div class="icons">
+            <a href="#"><img src="images/download (7).png"></a>
+            <a href="#"><img src="images/download (5).png"></a>
+            <a href="#"><img src="images/download (6).png"></a>
+            </div>
+
+        </div>
+        </div>
+    </div>
+
+    <div class="loginCard">
+        <h1> Sign Up </h1> <br>
+        <input placeholder="Name"> <br> <br>
+        
+        <div class="password-container">
+           <input type="password" id="password" placeholder="Password">
+            <i class="fa-solid fa-eye" id="eye"></i>
+        </div>
+
+        <div class="password-container">
+            <input type="password" id="password2" placeholder="Retype Password">
+            <i class="fa-solid fa-eye" id="eye2"></i>
+        </div>
+
+        
+
+        <button> Sign Up </button>
+    </div>
+
+    <div class="discountcard">
+        <h1> Subscribe and get 5% Off </h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque quia, dolor odit aspernatur </p> <br><br>
+        <input placeholder="Enter coupon code"> <button>Subscribe</button>
+    </div>
+
+    <div class="footer">
+        <img src="images/download (4).png">
+        <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing <br> Delectus optio nulla repellendus magnam, dicta quia    adipisicing <br>
+             elit. Quas hic soluta laudantium numquam minima,<br> 
+        </p>
+    </div>
+    <hr style="margin-top: 30px;">
+
+    <div class="disclaimer">
+        <p> Copyright 2024 - Abhyudaya Sharma - All rights reserved </p>
+    </div>
+
+    <script>
+        const password = document.getElementById("password");
+        const eye = document.getElementById("eye");
+
+        eye.addEventListener("click", function () {
+            if (password.type === "password") {
+                password.type = "text";
+                eye.classList.remove("fa-eye");
+                eye.classList.add("fa-eye-slash");
+            } else {
+                password.type = "password";
+                eye.classList.remove("fa-eye-slash");
+                eye.classList.add("fa-eye");
+            }
+        });
+
+        const password2 = document.getElementById("password2");
+        const eye2 = document.getElementById("eye2");
+
+        eye2.addEventListener("click", function () {
+            if (password2.type === "password") {
+                password2.type = "text";
+                eye2.classList.replace("fa-eye", "fa-eye-slash");
+            } else {
+                password2.type = "password";
+                eye2.classList.replace("fa-eye-slash", "fa-eye");
+    }
+});
+    </script>
+</body>
+</html>
